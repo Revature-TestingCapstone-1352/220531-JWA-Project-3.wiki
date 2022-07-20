@@ -13,3 +13,9 @@
 - git fetch + git pull
 - git switch staging
 - git merge main
+
+## How to Delete merged branches
+
+Use this code:
+- git branch --merged| egrep -v "(^\*|master|main|staging|skip_branch_name)"
+  - Where "skip_branch_name" is the name of branches you'd like to skip. Main and Staging are already included
