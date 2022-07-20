@@ -6,9 +6,9 @@
 
 ## July 21st, 2022 
 * Katie
-* * Yesterday:
-* * Today: 
-* * Roadblocks:
+ * Yesterday:
+ * Today: 
+ * Roadblocks:
 * Kevin
 * Andy
 * TC
