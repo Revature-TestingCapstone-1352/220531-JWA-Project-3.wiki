@@ -19,3 +19,7 @@
 Use this code:
 - git branch --merged| egrep -v "(^\*|master|main|staging|skip_branch_name)"
   - Where "skip_branch_name" is the name of branches you'd like to skip. Main and Staging are already included
+
+For your local machine to do a delete sub:
+- git branch --merged | egrep -v "(^\*|master|main|dev)" | xargs git branch -d
+  - above command will delete any branches that are merged into the current branch you are in.
