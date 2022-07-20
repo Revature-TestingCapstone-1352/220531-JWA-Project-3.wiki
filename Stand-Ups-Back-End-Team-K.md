@@ -3,3 +3,10 @@
 * Yesterday: git setup, backend documentation (what does what/purpose of things), 
 * Today: Kanban board set up, aggregate test case document
 * Road blocks: parts of code possibly not working, group not as familiar with Springboot
+
+## July 21st, 2022 
+* Kevin 
+    *adfja;sdx
+* Andy
+* TC
+* Katie
