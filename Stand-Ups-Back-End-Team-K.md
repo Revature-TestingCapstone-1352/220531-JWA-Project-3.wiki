@@ -5,10 +5,19 @@
 * Road blocks: parts of code possibly not working, group not as familiar with Springboot
 
 ## July 21st, 2022 
-* Katie
- * Yesterday:
- * Today: 
- * Roadblocks:
-* Kevin
-* Andy
-* TC
+### Katie:
+* Yesterday: 
+* Today: 
+* Roadblocks:
+### Kevin: 
+* Yesterday: 
+* Today: 
+* Roadblocks:
+### Andy: 
+* Yesterday: 
+* Today: 
+* Roadblocks:
+### TC: 
+* Yesterday: 
+* Today: 
+* Roadblocks:
