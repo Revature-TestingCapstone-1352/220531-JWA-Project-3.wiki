@@ -6,9 +6,9 @@
 
 ## July 21st, 2022 
 ### Katie:
-* Yesterday: 
-* Today: 
-* Roadblocks:
+* Yesterday: user service tests
+* Today: helping with whatever still needs to be done for end of sprint
+* Roadblocks: weather possibly, family members in hospital
 ### Kevin: 
 * Yesterday: 
 * Today: 
