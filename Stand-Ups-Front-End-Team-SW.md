@@ -20,17 +20,23 @@
 #### William Standup
 * What you have done yesterday
     * Focused on aggregate test document and setting it up for the whole team
-    * 
-
 * Some roadblocks you may have
+    * No real roadblocks, just slowing down a bit to try and keep the whole team around the same progress level
 * What you will do today
+    * Finish aggregate test document and requirement traceability matrix
+    * Making sure application is properly installed for everyone
 
 #### Khelil Standup
 * What you have done yesterday
+    * Focused on aggregate test document and setting it up for the whole team
 * Some roadblocks you may have
+    * 
 * What you will do today
+    * Finish aggregate test document
 
 #### Theresa Standup
 * What you have done yesterday
+    * Worked on the aggregate testing document
 * Some roadblocks you may have
 * What you will do today
+    * Out sick
