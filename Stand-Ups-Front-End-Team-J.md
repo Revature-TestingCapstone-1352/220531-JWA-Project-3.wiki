@@ -12,3 +12,16 @@
 
 <h6>Roadblocks</h6>
 - NA
+## Thursday 7/21/2022
+
+<h6>Worked on Yesterday</h6>
+- User stories
+- Divvied out tasks
+- Examined functions of the frontend
+- Worked on ATD
+- Started working on RTM
+<h6>Working on Today</h6>
+- Continuing work on RTM
+- Filling out missing fields within ATD
+<h6>Roadblocks</h6>
+- Knowing our capacity within the context of black box testing
