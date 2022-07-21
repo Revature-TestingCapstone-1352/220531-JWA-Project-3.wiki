@@ -12,10 +12,7 @@
 ## Discussed Information:
 - Git Repository setup SAVE FOR LAST AFTER LUNCH
   - Leads need to make the repository where we’ll work
-    - Main
-    - Final2
-    - Final2Last
-    - Staging
+    - Main, Final2, Final2Last, Staging
   - Everyone:
     - Clone 
     - Checkout -b “branch name”
