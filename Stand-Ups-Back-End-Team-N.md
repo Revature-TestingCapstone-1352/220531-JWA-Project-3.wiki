@@ -16,11 +16,11 @@
 ## July 21, 2022
 - Gerard
   - Yesterday:
-    - 
+    - Able to get tests written with 91% coverage for Cart Service. 
   - Today:
-    - 
+    - Move Cart Service for peer review
   - Roadblocks:
-    - 
+    - Pom.xml
 
 - Trevor
   - Yesterday:
