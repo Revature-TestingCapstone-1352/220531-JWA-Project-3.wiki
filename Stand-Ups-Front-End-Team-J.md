@@ -21,8 +21,8 @@
 * ###### Examined functions of the frontend
 * ###### Worked on ATD
 * ###### Started working on RTM
-<h6>Working on Today</h6>
-- Continuing work on RTM
-- Filling out missing fields within ATD
-<h6>Roadblocks</h6>
-- Knowing our capacity within the context of black box testing
+##### Working on Today
+* ###### Continuing work on RTM
+* ###### Filling out missing fields within ATD
+##### Roadblocks
+* ###### Knowing our capacity within the context of black box testing
