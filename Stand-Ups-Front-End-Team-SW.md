@@ -6,10 +6,12 @@
 * Roadblocks Experienced: Sick
 * Today: 
 * Roadblocks Expected: 
+
 #### Stephen Standup
 * What you have done yesterday
 * Some roadblocks you may have
 * What you will do today
+
 #### William Standup
 * What you have done yesterday
 * Some roadblocks you may have
@@ -19,6 +21,7 @@
 * What you have done yesterday
 * Some roadblocks you may have
 * What you will do today
+
 #### Theresa Standup
 * What you have done yesterday
 * Some roadblocks you may have
