@@ -2,7 +2,10 @@
 
 
 #### Joshua Standup
-
+* Yesterday: Sick
+* Roadblocks Experienced: Sick
+* Today: 
+* Roadblocks Expected: 
 #### Stephen Standup
 * What you have done yesterday
 * Some roadblocks you may have
