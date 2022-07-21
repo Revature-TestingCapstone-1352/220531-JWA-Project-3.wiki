@@ -30,9 +30,9 @@
 * What you have done yesterday
     * Focused on aggregate test document and setting it up for the whole team
 * Some roadblocks you may have
-    * 
+    * Connection to backend
 * What you will do today
-    * Finish aggregate test document
+    * Finish aggregate test document and connect to backend database.
 
 #### Theresa Standup
 * What you have done yesterday
