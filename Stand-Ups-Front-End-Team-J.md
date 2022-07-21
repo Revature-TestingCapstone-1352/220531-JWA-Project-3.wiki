@@ -12,6 +12,7 @@
 
 <h6>Roadblocks</h6>
 - NA
+
 ## Thursday 7/21/2022
 
 <h6>Worked on Yesterday</h6>
