@@ -16,6 +16,6 @@
 ### Andy: 
 * Covid - feel better soon!
 ### TC: 
-* Yesterday: 
-* Today: 
-* Roadblocks:
+* Yesterday: Populating Aggregate Testing Document, Peer Review
+* Today: Filling as needed
+* Roadblocks: Sleep deprivation
