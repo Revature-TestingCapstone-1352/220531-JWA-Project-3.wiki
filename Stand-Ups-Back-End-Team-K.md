@@ -14,9 +14,7 @@
 * Today: 
 * Roadblocks:
 ### Andy: 
-* Yesterday: 
-* Today: 
-* Roadblocks:
+* Covid - feel better soon!
 ### TC: 
 * Yesterday: 
 * Today: 
