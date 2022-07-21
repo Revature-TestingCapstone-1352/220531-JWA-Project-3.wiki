@@ -10,9 +10,9 @@
 * Today: helping with whatever still needs to be done for end of sprint
 * Roadblocks: weather possibly, family members in hospital
 ### Kevin: 
-* Yesterday: 
-* Today: 
-* Roadblocks:
+* Yesterday: completed test plan document, started writing game service tests
+* Today: finishing up game service tests
+* Roadblocks: wants to ask Trevor questions about tests
 ### Andy: 
 * Covid - feel better soon!
 ### TC: 
