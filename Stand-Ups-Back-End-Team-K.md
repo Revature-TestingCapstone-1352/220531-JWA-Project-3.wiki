@@ -19,3 +19,21 @@
 * Yesterday: Populating Aggregate Testing Document, Peer Review
 * Today: Filling as needed
 * Roadblocks: Sleep deprivation
+
+## July 22nd, 2022 
+### Katie:
+* Yesterday: 
+* Today: 
+* Roadblocks: 
+### Kevin: 
+* Yesterday: 
+* Today: 
+* Roadblocks: 
+### Andy: 
+* Yesterday: 
+* Today: 
+* Roadblocks:
+### TC: 
+* Yesterday: 
+* Today: 
+* Roadblocks: 
