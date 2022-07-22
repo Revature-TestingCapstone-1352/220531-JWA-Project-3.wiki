@@ -134,7 +134,6 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Today: 
 * Roadblocks Expected: 
 
-
 *Theresa*
 * Yesterday: 
 * Roadblocks Experienced: 
@@ -365,4 +364,134 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Yesterday: 
 * Roadblocks Experienced: 
 * Today: 
+* Roadblocks Expected: 
+
+# Week 3
+
+<u>**Monday 08/01/2022**</u>
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Stephen*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*William*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Khellil*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Theresa*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+<u>**Tuesday 08/02/2022**</u>
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Stephen*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*William*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Khellil*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Theresa*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+<u>**Wednesday 08/03/2022**</u>
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Stephen*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*William*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Khellil*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Theresa*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+<u>**Thursday 08/04/2022**</u> - Project 3 Presentation
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Stephen*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*William*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Khellil*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today: 
+* Roadblocks Expected: 
+
+*Theresa*
+* Yesterday: 
+* Roadblocks Experienced: 
+* Today:
 * Roadblocks Expected: 
