@@ -26,3 +26,23 @@
 * ###### Filling out missing fields within ATD
 ##### Roadblocks
 * ###### Knowing our capacity within the context of black box testing
+
+
+<hr>
+
+## Friday 07/22/2022
+
+### Worked on yesterday
+- Getting the Game Data
+- Entering the games into Katie's database.
+- We set up the project with the different packages and classes.
+- We began our tests and coding.
+- Jude knocked out the ATD and the RTM.
+- Discovering how to make the Page Object and A single runner class.
+
+### Working on Today
+- Making sure test code has no duplicates methods on POM.
+- Continue working on test cases.
+- 
+### Roadblocks
+- Figuring out one runner for all front end
