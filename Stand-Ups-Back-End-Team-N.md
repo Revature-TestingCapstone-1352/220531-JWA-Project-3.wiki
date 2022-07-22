@@ -39,3 +39,18 @@
     - Help where needed
   - Roadblocks:
     - Two methods in the service test don't return anything so he changed it to return a boolean in order to create the test
+## July 22nd, 2022: 
+-Trevor: 
+  -Yesterday: worked on tests, needs to peer review them
+  -Today: Help out front end 
+  -Roadblocks: None
+
+-Robert 
+  -Yesterday: studying for interviews and stuff, a bit of debugging help
+  -Today: helping to debug front end
+  -Roadblocks: none 
+
+-Gerard 
+  -Yesterday: cart services tests 
+  -Today: front-end debugging 
+  -Roadblocks: none
