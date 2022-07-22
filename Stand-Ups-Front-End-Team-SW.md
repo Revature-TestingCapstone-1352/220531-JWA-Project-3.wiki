@@ -53,28 +53,28 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: N/A
 
 *Stephen*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finished the Aggregate Testing Document. Finished Test Plan Document. Started working on selenium tests. Started work on the home page, login page, and set up the runner.
+* Roadblocks Experienced: Errors that we are struggling to figure out.
+* Today: Finish up step implementations.
+* Roadblocks Expected: N/A
 
 *William*
-* Yesterday: 
+* Yesterday: Finished up Aggregate Testing Document and Requirements Traceability Matrix. Helped team set up everything and get to a point of being ready to begin testing.
 * Roadblocks Experienced: 
 * Today: 
-* Roadblocks Expected: 
+* Roadblocks Expected: N/A
 
 *Khellil*
-* Yesterday: Finish aggregate test document and connect to backend database.
-* Roadblocks Experienced: Network connection to backend database.
-* Today: Start coding, Selenium tests
-* Roadblocks Expected: 
+* Yesterday: Finished Aggregate Testing Document. Worked on setting up the frontend and backend working in union. Worked on studying Selenium in order to gain understanding.
+* Roadblocks Experienced: Issues with connecting with the database.
+* Today: Starting work on Selenium Tests.
+* Roadblocks Expected: Difficulties with Selenium
 
 *Theresa*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Out yesterday
+* Roadblocks Experienced: N/A
+* Today: Beginning work on test cases. 
+* Roadblocks Expected: N/A
 
 <u>**Saturday 07/23/2022**</u>
 
