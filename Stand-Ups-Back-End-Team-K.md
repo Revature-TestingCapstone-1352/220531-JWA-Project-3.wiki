@@ -22,18 +22,16 @@
 
 ## July 22nd, 2022 
 ### Katie:
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: Proofread Test Plan documents
+* Today: Combine all test plan documents into 1, fill in when needed
+* Roadblocks: None
 ### Kevin: 
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: Game service tests
+* Today: Presentation/floating
+* Roadblocks: Learning about Optional
 ### Andy: 
-* Yesterday: 
-* Today: 
-* Roadblocks:
+* COVID
 ### TC: 
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: Peer reviewed most unit tests
+* Today: Presentation
+* Roadblocks: None
