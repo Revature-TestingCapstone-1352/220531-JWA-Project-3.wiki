@@ -65,9 +65,9 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: 
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
+* Yesterday: Finish aggregate test document and connect to backend database.
+* Roadblocks Experienced: Network connection to backend database.
+* Today: Start coding, Selenium tests
 * Roadblocks Expected: 
 
 *Theresa*
