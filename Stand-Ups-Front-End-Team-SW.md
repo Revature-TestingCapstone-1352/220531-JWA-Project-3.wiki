@@ -47,10 +47,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Friday 07/22/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Helped finish up the Aggregate Testing Document, began writing Selenium tests assigned to me and finished two
+* Roadblocks Experienced: N/A
+* Today: Finish the Selenium tests assigned to me and help out wherever I can
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
