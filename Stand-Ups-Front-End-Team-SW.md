@@ -79,10 +79,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Saturday 07/23/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finishe the Selenium tests assigned to me, peer-reviewed two of Stephen's tests, helped out with git problems of other members of the frontend, and fixed a roadblock we were encountering on frontend testing
+* Roadblocks Experienced: None personally
+* Today: N/A, taking the day off
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
@@ -111,10 +111,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Sunday 07/24/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: N/A, day off
+* Roadblocks Experienced: N/A
+* Today: Preparing for my portion of our cohort's presentation to Dan tomorrow, getting ready for phase 2, studying/preparing for interviews
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
@@ -145,10 +145,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Monday 07/25/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Prepared for my portion of our cohort's presentation to Dan tomorrow, got ready for phase 2, studied/prepared for interviews
+* Roadblocks Experienced: N/A
+* Today: Participating in the presentation to Dan, helping out wherever I can/am needed, studying/preparing for interviews in the off-hours
+* Roadblocks Expected: We'll see
 
 *Stephen*
 * Yesterday: 
