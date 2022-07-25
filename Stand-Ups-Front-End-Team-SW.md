@@ -97,10 +97,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: 
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: worked on my tests. done tow user story
+* Roadblocks Experienced: "Element Is Not Clickable at Point” Error
+* Today: Keep working on the last user story
+* Roadblocks Expected: N/A
 
 *Theresa*
 * Yesterday: 
