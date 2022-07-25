@@ -11,7 +11,7 @@
 * ###### Test planning document.
 
 ##### Roadblocks
-* ###### NA
+* ###### N/A
 
 ## Thursday 7/21/2022
 
