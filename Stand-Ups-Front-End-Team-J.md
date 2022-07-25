@@ -38,12 +38,12 @@
 - We set up the project with the different packages and classes.
 - We began our tests and coding.
 - Jude knocked out the ATD and the RTM.
-- Discovering how to make the Page Object and A single runner class.
+- Discovering how to make the Page Object and a single runner class.
 
 ### Working on Today
 - Making sure test code has no duplicates methods on POM.
 - Continue working on test cases.
-- 
+
 ### Roadblocks
 - Figuring out one runner for all front end
 
