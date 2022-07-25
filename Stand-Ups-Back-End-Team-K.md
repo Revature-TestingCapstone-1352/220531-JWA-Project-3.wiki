@@ -35,3 +35,19 @@
 * Yesterday: Peer reviewed most unit tests
 * Today: Presentation
 * Roadblocks: None
+
+## July 22nd, 2022 
+### Katie:
+* Yesterday: DB issues
+* Today: Fill in as needed 
+* Roadblocks: None
+### Kevin: 
+* Yesterday: Worked with TC on preliminary presentation
+* Today: Open to working on anything (presentation or otherwise)
+* Roadblocks: had to work at other job this weekend
+### Andy: 
+* COVID
+### TC: 
+* Yesterday: worked on presentation
+* Today: up for whatever, needs to do a few things on presentation
+* Roadblocks: need info from Front End
