@@ -36,7 +36,7 @@
 * Today: Presentation
 * Roadblocks: None
 
-## July 22nd, 2022 
+## July 25th, 2022 
 ### Katie:
 * Yesterday: DB issues
 * Today: Fill in as needed 
