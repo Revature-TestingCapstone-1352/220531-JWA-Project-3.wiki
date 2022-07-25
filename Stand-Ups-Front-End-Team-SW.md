@@ -151,28 +151,28 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: We'll see
 
 *Stephen*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: I had basically studied for interviews
+* Roadblocks Experienced: N/A
+* Today: Will work on finishing the rest of my user stories
+* Roadblocks Expected: bugs that need to be dealt with
 
 *William*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
+* Yesterday: Worked as a group and fixed some errors we were all having. Discussed selenium best practices. Started working on some of test cases. Worked on some yesterday.
+* Roadblocks Experienced: Felt sick yesterday
+* Today: Work on finishing all of the test cases today.
 * Roadblocks Expected: 
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
+* Yesterday: Worked on user stories over the weekend finished 2 user stories
+* Roadblocks Experienced: bugs and figuring out the problems over the weekend
+* Today: Prepare for QC and finish the last user story
 * Roadblocks Expected: 
 
 *Theresa*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Worked on sprint grooming exercise for the username. Submitted the application for infosys.
+* Roadblocks Experienced: User story was a higher level than they thought it was. 
+* Today: Finish working on sprint grooming and finishing selenium test
+* Roadblocks Expected: Not knowing that QC is today.
 
 <u>**Tuesday 07/26/2022**</u>
 
