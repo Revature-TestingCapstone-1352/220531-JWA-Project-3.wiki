@@ -26,3 +26,33 @@
   - Roadblocks:
     - Sick team members
     - Moving to the team RDS instance, the games were lost.
+
+## 7/25/22
+
+### Back-End
+  - Yesterday:
+    - Worked on presentation
+    - Sent members to dispatch to help front-end
+    - Test Plan Document
+  - Today: 
+    - Controller Tests
+    - Continuing with dispatch
+      - going through current tickets and updating Kan Ban Boards
+
+  - Roadblocks:
+    - Mocking Spring-boot
+      - Dan has provided a helpful link
+
+### Front-End
+  - Yesterday:
+    - Solving organizational structure of tests
+      - Adapted to novel page structure model presented by Jude/Tyler
+    - Some test cases were finished and put into peer review
+
+  - Today:
+    - Merge code
+    - Realized that Jude put a dispatch card out for one of his branches he deleted
+
+  - Roadblocks:
+    - Runners and pages organization - in progress
+    - Timeline issues, communication issues between specifying branch in the dispatch ticket. - resolved
