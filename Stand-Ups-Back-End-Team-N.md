@@ -54,3 +54,10 @@
   - Yesterday: cart services tests 
   - Today: front-end debugging 
   - Roadblocks: none
+
+## July 25, 2022:
+
+- Dispatch Team:
+  - Yesterday: Got many tickets and began opening their peer review cases
+  - Today: Dealing with the tickets received
+  - Roadblock: connections limit (resolved)
