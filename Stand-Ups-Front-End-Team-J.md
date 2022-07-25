@@ -46,3 +46,21 @@
 - 
 ### Roadblocks
 - Figuring out one runner for all front end
+
+
+<hr>
+
+## Monday 07/25/2022
+
+### Worked on yesterday
+- User can click on the pagination and it does pass.
+- Worked on user stories and test cases.
+- sent them to peer review.
+
+### Working on Today
+- Merging all of our code together
+- Continuing working on the user stories and test cases
+- set them up for peer review, using tickets.
+
+### Roadblocks
+- working with everyone's code and knowing how and where to start to get it connected. -> in the future,  I would walk through the login and the homepage and setting up all the nav links for everyone.
