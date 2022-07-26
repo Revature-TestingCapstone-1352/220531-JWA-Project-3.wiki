@@ -51,3 +51,21 @@
 * Yesterday: worked on presentation
 * Today: up for whatever, needs to do a few things on presentation
 * Roadblocks: need info from Front End
+
+## July 26th, 2022 
+### Katie:
+* Yesterday: DB management + User Controller tests
+* Today: Mock interview this afternoon (prep for that) + fill in as needed
+* Roadblocks: None
+### Kevin: 
+* Yesterday: Game Controller test + peer review
+* Today: Interview, work on other tests if needed
+* Roadblocks: learning new Spring stuff
+### Andy: 
+* Yesterday: Not dying 
+* Today: Catch up on everything
+* Roadblocks: Been out with Covid
+### TC: 
+* Yesterday: Wishlist Controller tests
+* Today: Interview, fill as needed
+* Roadblocks: Figuring out how to use Spring
