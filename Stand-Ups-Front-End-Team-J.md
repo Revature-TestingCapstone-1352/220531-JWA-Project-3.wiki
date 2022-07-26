@@ -64,3 +64,15 @@
 
 ### Roadblocks
 - working with everyone's code and knowing how and where to start to get it connected. -> in the future,  I would walk through the login and the homepage and setting up all the nav links for everyone.
+
+
+## Tuesday 07/26/2022
+
+### Worked on yesterday
+- 
+
+### Working on Today
+- 
+
+### Roadblocks
+- 
