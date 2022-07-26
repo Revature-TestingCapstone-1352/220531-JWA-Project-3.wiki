@@ -77,3 +77,8 @@
   - Yesterday: resolved some tickets for Dispatch team
   - Today: Mock interview in afternoon, continue doing Dispatch work
   - Roadblocks: 
+
+- Nathan
+  - Yesterday: began the ATD documentation for cart controller tests
+  - Today: finish cart controller tests
+  - Roadblocks: 
