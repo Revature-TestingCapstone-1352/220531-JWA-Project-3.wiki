@@ -68,11 +68,28 @@
 
 ## Tuesday 07/26/2022
 
-### Worked on yesterday
-- 
+### Evan
+* Yesterday: Finished testing my two features and merged my code into our staging branch. Helped others with Selenium testing
+* Today: Continue to add to my tests and improve them, and help others as necessary
+* Roadblocks: Getting everyone on the same page for how we write our Selenium tests
 
-### Working on Today
-- 
+### Josh
+* Yesterday: Helped people out with their coding and its organization. Merged my code and helped people fix their mergies. Worked a little on my features
+* Today: Finish all of my features. Help re-merge our group's code at end of the day to our sub-staging branch
+* Roadblocks: Not sure if I was a team player yesterday
 
-### Roadblocks
-- 
+### Tyler
+* Yesterday: Merged my code into our staging branch. Assisted people in creating their features
+* Today: Finishing out our team's requirements.
+* Roadblocks: N/A
+
+### Jude
+* Yesterday: Merged my code into our staging branch. Helped with merging everyone's code
+* Today: Be in charge of merging our team's code at the end of the day
+* Roadblocks: 
+
+### Mohamed (Wasn't here)
+* Yesterday: 
+* Today: 
+* Roadblocks: 
+
