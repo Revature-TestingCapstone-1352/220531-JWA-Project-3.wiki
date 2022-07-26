@@ -59,7 +59,7 @@
 * Roadblocks: None
 ### Kevin: 
 * Yesterday: Game Controller test + peer review
-* Today: Interview, work on other tests if needed
+* Today: Mock interview, work on other tests if needed
 * Roadblocks: learning new Spring stuff
 ### Andy: 
 * Yesterday: Not dying 
@@ -67,5 +67,5 @@
 * Roadblocks: Been out with Covid
 ### TC: 
 * Yesterday: Wishlist Controller tests
-* Today: Interview, fill as needed
+* Today: Mock interview, fill as needed
 * Roadblocks: Figuring out how to use Spring
