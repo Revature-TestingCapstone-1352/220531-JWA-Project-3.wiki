@@ -88,7 +88,7 @@
 * Today: Be in charge of merging our team's code at the end of the day
 * Roadblocks: 
 
-### Mohamed (Wasn't here)
+### Mohamed (Wasn't here to do standup)
 * Yesterday: 
 * Today: 
 * Roadblocks: 
