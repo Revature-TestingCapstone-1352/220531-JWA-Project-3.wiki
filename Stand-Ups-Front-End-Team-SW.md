@@ -183,28 +183,28 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: Some of the team members on the front-end are behind schedule, but those of us who're done will help them catch up one way or another
 
 *Stephen*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Worked to complete the register feature. Worked towards completing the remove from wishlist feature.
+* Roadblocks Experienced: N/A
+* Today: Go through bugs today. Study for QC and Interviews. 
+* Roadblocks Expected: N/A
 
 *William*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finished test cases for the logout edge cases.
+* Roadblocks Experienced: Sidelined by illness for much of the day.
+* Today: Help fix any merging issues in regards to those edge cases. Studying for QC/Interviews. Helping any coworkers who need it.
+* Roadblocks Expected: N/A
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Working through test cases
+* Roadblocks Experienced: Issues with errors
+* Today: Doing some refactoring of the code
+* Roadblocks Expected: Issues with errors
 
 *Theresa*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finished case grooming. Started working on code.
+* Roadblocks Experienced: N/A
+* Today: Starting to work on step implementations.
+* Roadblocks Expected: N/A
 
 <u>**Wednesday 07/27/2022**</u>
 
