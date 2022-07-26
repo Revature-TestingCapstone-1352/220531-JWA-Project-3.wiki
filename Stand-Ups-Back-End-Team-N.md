@@ -61,3 +61,19 @@
   - Yesterday: Got many tickets and began opening their peer review cases
   - Today: Dealing with the tickets received
   - Roadblock: connections limit (resolved)
+
+## July 26th, 2022: 
+- Trevor: 
+  - Yesterday: resolved some tickets for Dispatch team
+  - Today: Mock interview in afternoon, continue doing Dispatch work
+  - Roadblocks: 
+
+- Robert 
+  - Yesterday: resolved some tickets for Dispatch team
+  - Today: Mock interview in afternoon (possible), continue doing Dispatch work
+  - Roadblocks: 
+
+- Gerard 
+  - Yesterday: resolved some tickets for Dispatch team
+  - Today: Mock interview in afternoon, continue doing Dispatch work
+  - Roadblocks: 
