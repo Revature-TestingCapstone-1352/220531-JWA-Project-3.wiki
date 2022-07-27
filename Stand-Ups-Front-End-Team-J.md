@@ -93,3 +93,53 @@
 * Today: 
 * Roadblocks: 
 
+
+<hr>
+
+
+
+
+## Tuesday 07/27/2022
+
+### Evan
+* Yesterday: 
+- Added a test to one of his features
+- Refactored tests.
+- Merged to team2_staging
+* Today: 
+- Merging with team
+* Roadblocks: 
+- n/a
+
+### Josh
+* Yesterday: finished both features
+- helped out with teammates merging and coding.
+* Today: 
+- We will all be merging our code and making sure everything runs together
+- Then we will push it to the staging branch.
+* Roadblocks: 
+
+### Tyler
+* Yesterday: 
+- Assisted in merging code.
+- Studied for QC.
+* Today: Help cut the fat off our code to clean it up a lot a bit.
+
+* Roadblocks:  n/a
+
+### Jude
+* Yesterday: 
+- Fine tuned code
+- Merging and making sure that everything runs.
+* Today: 
+- Continue to merge.
+* Roadblocks: 
+- First figuring out how to not mess up git
+- How do I unmess up git.
+- Looking other people's code and wondering "What is this???"
+
+### Mohamed (Mohamed will right his own)
+* Yesterday: 
+* Today: 
+* Roadblocks: 
+
