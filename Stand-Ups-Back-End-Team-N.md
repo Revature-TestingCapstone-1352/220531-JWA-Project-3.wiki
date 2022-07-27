@@ -82,3 +82,25 @@
   - Yesterday: began the ATD documentation for cart controller tests
   - Today: finish cart controller tests
   - Roadblocks: 
+
+## July 27, 2022
+
+- Dispatch
+  - Yesterday:
+    - completed dispatch tickets
+    - studied
+  - Today:
+    - Will get to tickets after QC
+    - studying is main priority
+  - Roadblocks:
+    - none at the moment
+
+- Nathan
+  - Yesterday
+    - Controller tests for the cart controller class
+    - merged back-end into staging
+  - Today:
+    - Study for QC
+    - watch the example presentation Andrew mentioned and take notes
+  - Roadblocks
+    - none
