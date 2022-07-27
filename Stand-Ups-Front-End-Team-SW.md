@@ -41,6 +41,7 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * What you have done yesterday
     * Worked on the aggregate testing document
 * Some roadblocks you may have
+    * N/A
 * What you will do today
     * Out sick
 
@@ -201,7 +202,7 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: Issues with errors
 
 *Theresa*
-* Yesterday: Finished case grooming. Started working on code.
+* Yesterday: Finished sprint grooming for test case. Started working on code.
 * Roadblocks Experienced: N/A
 * Today: Starting to work on step implementations.
 * Roadblocks Expected: N/A
@@ -235,8 +236,8 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 *Theresa*
 * Yesterday: Finishing up her user story/integration reached out for help where she needed it
 * Roadblocks Experienced: Team was not able to see full code 
-* Today: Study for QC and fixing up the issues that we are all seeing
-* Roadblocks Expected: Team members not being able to see her code
+* Today: Study for QC and fixing up the issues with my code not being completely visible to other team members. 
+* Roadblocks Expected: N/A
 
 <u>**Thursday 07/28/2022**</u>
 
