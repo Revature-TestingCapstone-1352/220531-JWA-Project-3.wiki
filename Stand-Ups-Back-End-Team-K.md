@@ -81,7 +81,7 @@
 * Roadblocks: 
 ### Andy: 
 * Yesterday: Worked on presentation
-* Today: Work on presentation
+* Today: Studying + bugs for front end
 * Roadblocks: Technical difficulties
 ### TC: 
 * Yesterday: Studying
