@@ -209,10 +209,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Wednesday 07/27/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Helping out wherever I am needed, preparing for QC tomorrow/interviews
+* Roadblocks Experienced: Some of the team members on the front-end are behind schedule, but those of us who're done will help them catch up one way or another
+* Today: Studying for interviews/QC, interview with Dan at 12PM EST
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
