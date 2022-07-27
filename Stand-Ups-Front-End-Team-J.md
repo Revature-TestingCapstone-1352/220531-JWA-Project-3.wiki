@@ -138,8 +138,8 @@
 - How do I unmess up git.
 - Looking other people's code and wondering "What is this???"
 
-### Mohamed (Mohamed will right his own)
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+### Mohamed 
+* Yesterday: Fixing an assertion error
+* Today: Step implementation fix. Adding a new function to see if it could work.
+* Roadblocks: Unable to find where the error is originating
 
