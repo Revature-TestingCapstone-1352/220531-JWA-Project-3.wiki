@@ -215,28 +215,28 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: N/A
 
 *Stephen*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Helping out anyone that needs help, Prepared for QC yesterday, Finished up my user stories/testcases
+* Roadblocks Experienced: N/A
+* Today: Studying for QC, Helping out others
+* Roadblocks Expected: N/A
 
 *William*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finished up integrating tests into front_end_team1 branch, spent most of the day helping the team / dispatch 
+* Roadblocks Experienced: There was some issues with some git ignores
+* Today: Most of the day working on QC, tightening up some work documents that we need to work on more
+* Roadblocks Expected: N/A
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Worked with the issue the bug. Got some help from Stephen/Joshua.
+* Roadblocks Experienced: Needed help with a bug/ made a dispatch ticket for a bug / didn't prepare for QC today
+* Today: Hope to fix these issues today and get some time to study for QC.
+* Roadblocks Expected: N/A
 
 *Theresa*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finishing up her user story/integration reached out for help where she needed it
+* Roadblocks Experienced: Team was not able to see full code 
+* Today: Study for QC and fixing up the issues that we are all seeing
+* Roadblocks Expected: Team members not being able to see her code
 
 <u>**Thursday 07/28/2022**</u>
 
