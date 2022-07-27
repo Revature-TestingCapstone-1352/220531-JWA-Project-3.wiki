@@ -69,3 +69,21 @@
 * Yesterday: Wishlist Controller tests
 * Today: Mock interview, fill as needed
 * Roadblocks: Figuring out how to use Spring
+
+## July 27th, 2022 
+### Katie:
+* Yesterday: Studying
+* Today: TPD update to include Controller tests + more studying 
+* Roadblocks: None
+### Kevin: 
+* Yesterday: Study + one merge 
+* Today: More studying for QC and interview
+* Roadblocks: 
+### Andy: 
+* Yesterday: 
+* Today: 
+* Roadblocks: Technical difficulties
+### TC: 
+* Yesterday: Studying
+* Today: Studying devops topics
+* Roadblocks: 
