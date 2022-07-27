@@ -80,8 +80,8 @@
 * Today: More studying for QC and interview
 * Roadblocks: 
 ### Andy: 
-* Yesterday: 
-* Today: 
+* Yesterday: Worked on presentation
+* Today: Work on presentation
 * Roadblocks: Technical difficulties
 ### TC: 
 * Yesterday: Studying
