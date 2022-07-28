@@ -248,28 +248,28 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: indeterminate at this point, but not N/A
 
 *Stephen*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Mostly studying for QC and Interviews.
+* Roadblocks Experienced: Did not meet goal of getting things merged
+* Today: Work on getting things merged into a single frontend branch. Practicing for presentation. Defect documentations.
+* Roadblocks Expected: N/A
 
 *William*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Fixing up bugs in our frontend_team_1 branch. Mostly studying for QC and Interviews.
+* Roadblocks Experienced: Did not meet goal of getting things merged
+* Today: Work on getting things merged into a single frontend branch. Clean up documentation. Begin Defect documentations.
+* Roadblocks Expected: Merging may take longer than expected. Merge conflicts and unforseen interaction.
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Worked on code. Got code running on machine. Studied for QC and interviews.
+* Roadblocks Experienced: Issues with bugs and glitches.
+* Today: Create tickets and get tests peer reviewed.
+* Roadblocks Expected: N/A
 
 *Theresa*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Studied for QC and interviews. Bug fixing on test cases.
+* Roadblocks Experienced: QC burnout.
+* Today: Defect reporting. Fix up reports. 
+* Roadblocks Expected: N/A
 
 <u>**Friday 07/29/2022**</u>
 
