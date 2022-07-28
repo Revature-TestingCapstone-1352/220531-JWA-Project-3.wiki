@@ -104,3 +104,9 @@
     - watch the example presentation Andrew mentioned and take notes
   - Roadblocks
     - none
+
+## July 28, 2022
+  - Dispatch
+    - Yesterday: studied for QC
+    - Today: finish the rest of dispatch tickets
+    - Roadblocks: none
