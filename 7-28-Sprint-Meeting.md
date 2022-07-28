@@ -19,9 +19,10 @@
   - Things needed:
     - Defect ID
     - Defect description
-    - Intended Feature
-    - Steps to replicate
-    - Regression Test (if applicable)
+    - Action Steps
+    - Expected 
+    - Actual
+    - Severity
 
 - Presentation Work
   - Big focus on Front-End
