@@ -91,5 +91,5 @@
 ## July 28th, 2022
 * Kevin: worked on studying yesterday, today is interview + alleviating front-end stress, no roadblocks
 * Katie: studied yesterday and updated TPD, today is studying + doing whatever is needed, no roadblocks
-* TC: 
+* TC: QC yesterday; Flex-fill today; no roadblocks
 * Andy: studied for QC yesterday, today has interview with Dan and can help on outline + presentation, no roadblocks
