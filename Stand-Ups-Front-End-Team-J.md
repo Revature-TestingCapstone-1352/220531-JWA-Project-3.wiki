@@ -149,21 +149,21 @@
 
 
 ### Evan
-Yesterday: Studied for QC. Trimming out unnecessary code together.
-Today: Continuing trimming out code and merge our code with Team 1.
-Roadblocks: N/A
+• Yesterday: Studied for QC. Trimming out unnecessary code together.
+• Today: Continuing trimming out code and merge our code with Team 1.
+• Roadblocks: N/A
 
 ### Josh
-Yesterday: Studied for QC. Helped trim out the code together.
-Today: Study more for interviews/QC. Before, looking over the code together and merge with Team 1.
-Roadblocks: N/A
+• Yesterday: Studied for QC. Helped trim out the code together.
+• Today: Study more for interviews/QC. Before, looking over the code together and merge with Team 1.
+• Roadblocks: N/A
 
 ### Jude
-Yesterday: Studied for QC. Helped trim out the code together.
-Today: Code merging with Team 1.
-Roadblocks: N/A
+• Yesterday: Studied for QC. Helped trim out the code together.
+• Today: Code merging with Team 1.
+• Roadblocks: N/A
 
 ### Mohamed
-Yesterday: Prepared for QC. Working on my filter rating
-Today: Meeting with Dan for Mock Interview
-Roadblocks: N/A
+• Yesterday: Prepared for QC. Working on my filter rating
+• Today: Meeting with Dan for Mock Interview
+• Roadblocks: N/A
