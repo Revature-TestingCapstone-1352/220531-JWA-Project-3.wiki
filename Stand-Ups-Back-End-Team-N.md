@@ -110,3 +110,19 @@
     - Yesterday: studied for QC
     - Today: finish the rest of dispatch tickets
     - Roadblocks: none
+
+## July 29, 2022
+  - Dispatch
+    - Yesterday: Tickets
+    - Today: finish any incoming tickets
+    - Roadblocks:
+
+  - Gerard:
+    - Yesterday: Created slides in the power point
+    - Today: Work on projects
+    - Roadblocks:
+
+  - Nathan:
+    - Yesterday: Meeting scheduling and presentation work
+    - Today: merge closure meeting, check up with front-end
+    - Roadblocks: none
