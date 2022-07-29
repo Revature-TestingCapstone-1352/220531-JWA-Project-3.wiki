@@ -274,22 +274,22 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Friday 07/29/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: worked on writing/checking when you click on a filter to determine how many games are on a filter. Also prepared for interviews
+* Roadblocks Experienced: Can't get the filter system to work
+* Today: Putting in dispatch ticket to get the filter resolved
+* Roadblocks Expected: Trying to finish up working on the bug
 
-*Stephen*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+*Stephen* 
+* Yesterday: Attended Sprint Meeting 
+* Roadblocks Experienced: N/A
+* Today: Out today
+* Roadblocks Expected: N/A 
 
 *William*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Most of the day working on merge for front end teams into a single branch to be ready for staging. Worked on some documentation
+* Roadblocks Experienced: conflicts with unintended interactions and merge conflicts
+* Today: Fixing some issues with the unintended interactions
+* Roadblocks Expected: None foreseen
 
 *Khellil*
 * Yesterday: 
@@ -298,10 +298,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: 
 
 *Theresa*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Prepared for interviews to come, worked on updates to Test Cases, worked on the PowerPoint Presentation
+* Roadblocks Experienced: N/A
+* Today: Final touches on the presentation slides. 
+* Roadblocks Expected: N/A
 
 <u>**Saturday 07/30/2022**</u>
 
