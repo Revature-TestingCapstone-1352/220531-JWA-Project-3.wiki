@@ -93,3 +93,9 @@
 * Katie: studied yesterday and updated TPD, today is studying + doing whatever is needed, no roadblocks
 * TC: QC yesterday; Flex-fill today; no roadblocks
 * Andy: studied for QC yesterday, today has interview with Dan and can help on outline + presentation, no roadblocks
+
+## July 29th, 2022
+* Kevin: backend defect document yesterday, today is open for fill-in, no roadblocks
+* Katie: yesterday = studying + sprint meeting, today = more studying + working on TPD, no roadblocks
+* TC: worked w/Andy on ppt yesterday, today = working on ppt + studying, roadblocks: need some people from front end to communicate for presentation
+* Andy: worked w/TC on ppt yesterday, today is ppt + studying, roadblocks: need to communicate w/front end people
