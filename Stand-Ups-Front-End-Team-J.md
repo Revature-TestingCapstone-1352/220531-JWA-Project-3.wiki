@@ -101,7 +101,7 @@
 
 
 
-## Tuesday 07/27/2022
+## Wednesday 07/27/2022
 
 ### Evan
 * Yesterday: 
