@@ -292,10 +292,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 * Roadblocks Expected: None foreseen
 
 *Khellil*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: finished all my user stories and got coding done and review them.
+* Roadblocks Experienced: element not clickable at this point.
+* Today: preparing for interviews and open for help in any activity.
+* Roadblocks Expected: expecting everything
 
 *Theresa*
 * Yesterday: Prepared for interviews to come, worked on updates to Test Cases, worked on the PowerPoint Presentation
