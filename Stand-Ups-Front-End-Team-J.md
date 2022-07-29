@@ -172,3 +172,63 @@
 * Yesterday: Prepared for QC. Trimming code with the team.
 * Today: Trimming more "fat" off the code.
 * Roadblocks: Computer takes forever to boot.
+
+<hr>
+
+
+## Friday 7/29/2022
+
+
+### Evan
+* Yesterday: 
+- Helped debug code.
+- Started working on presentation
+- Helped get the defect report up and running with team
+* Today: 
+- Helping full team merge.
+- Keep working on presentation.
+* Roadblocks: 
+- Na
+
+### Josh
+* Yesterday: 
+- I was able to meet with dispatch, and my team helped me with the dispatch ticket, and that was cleared.
+- Was able to merge t2s with front_end_t1.  
+- Fixed the mergies.
+- organized the code after mergies.
+- Fun am meeting.
+* Today: 
+- Help merge all the code.
+- Help out where my team tells me to.
+* Roadblocks: 
+- Slowing down our minds and actions, to ensure accuracy.  So close to checkered flag.
+
+### Jude
+* Yesterday: 
+- Worked on defects
+- Worked on presentation.
+- Worked on ATD and other test documentation.
+- Updated Testing Matrix.
+- Updated KahnBan Board.
+* Today: 
+- Helping full team merge.
+* Roadblocks: 
+- coordinating with others.
+- weakness of the mind.
+
+### Mohamed
+* Yesterday: 
+- Worked with Dan on his code.
+* Today: 
+* Roadblocks: 
+
+### Tyler
+* Yesterday: 
+- Setup the defect report sheet
+- Fixed issue where front end tests would run and back-end tests would not.
+     - Made them all run in one go.
+* Today: 
+- Helping full team code merge.
+- Making sure the solution works in eclipse, because Tyler uses intelliJ
+* Roadblocks: 
+- NA
