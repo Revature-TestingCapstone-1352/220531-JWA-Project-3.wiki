@@ -276,7 +276,7 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 *Joshua*
 * Yesterday: worked on writing/checking when you click on a filter to determine how many games are on a filter. Also prepared for interviews
 * Roadblocks Experienced: Can't get the filter system to work
-* Today: Putting in dispatch ticket to get the filter resolved
+* Today: Finish filter test
 * Roadblocks Expected: Trying to finish up working on the bug
 
 *Stephen* 
@@ -306,10 +306,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Saturday 07/30/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finished filter test, stayed until 7:30PM EST on Zoom with Nathan to get Cucumber, Service, and Controller tests to only run once each
+* Roadblocks Experienced: Filter test explicit waits vs. Thread.sleep()
+* Today: study for Hexaware assessment and interview
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
@@ -338,10 +338,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Sunday 07/31/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: studied for Hexaware assessment and interview
+* Roadblocks Experienced: N/A
+* Today: study for Hexaware assessment and interview
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
@@ -372,10 +372,10 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 <u>**Monday 08/01/2022**</u>
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: studied for Hexaware assessment and interview
+* Roadblocks Experienced: N/A
+* Today: Take Hexaware assessment in the morning, possibly having the interview later today as well, help out where I can otherwise
+* Roadblocks Expected: N/A
 
 *Stephen*
 * Yesterday: 
