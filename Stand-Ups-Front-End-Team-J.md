@@ -236,3 +236,70 @@
 - Making sure the solution works in eclipse, because Tyler uses intelliJ
 * Roadblocks: 
 - NA
+
+
+
+<hr>
+
+
+## Friday 7/29/2022
+
+
+### Evan
+* Yesterday: 
+- Worked on Presentation
+- Helped Fixed Mergies
+* Today: 
+- Interview Prep
+- Studying
+- Working on presentation.
+- Help any where the team needs
+* Roadblocks: 
+- N/A
+
+### Josh
+* Yesterday: 
+- Fixed Mergies
+- Merged all of front-end teams together.
+- Merged front-end and back-end together.
+- Studied
+* Today:
+- Interview Prep
+- Help on presentation
+- Help any where the team needs.
+* Roadblocks: 
+
+
+### Jude
+* Yesterday: 
+- Fixed Mergies
+- Presentation help
+* Today: 
+- Presentation help
+- Interview practice
+- Help any where the team needs
+* Roadblocks: 
+- Communication
+
+### Mohamed
+* Yesterday: 
+- Email step implementation
+- Filter steps worked on, and looked at how Joshua did it.
+* Today: 
+- Interview study
+- presentation work.
+- Help any where the team needs
+* Roadblocks: 
+- Besides filter none
+
+### Tyler
+* Yesterday: 
+- Fixing Mergies
+- Helping find solution to running all tests at once.
+* Today: 
+- Studying
+- Interview Prep
+- Presentation readiness
+- Help any where the team needs
+* Roadblocks: 
+- N/A
