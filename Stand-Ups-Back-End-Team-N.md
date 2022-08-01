@@ -126,3 +126,19 @@
     - Yesterday: Meeting scheduling and presentation work
     - Today: merge closure meeting, check up with front-end
     - Roadblocks: none
+
+## August 1, 2022
+  - Dispatch:
+    - Yesterday: Tickets were completed
+    - Today: Open, willing to help
+    - Roadblocks: None
+
+  - Gerard:
+    - Yesterday: Page for Dispatch made on presentation
+    - Today: Add speaker notes to that page
+    - Roadblocks: None
+
+  - Nathan:
+    - Yesterday: Code Merging Front/Back End
+    - Today: Fix the rest of the tests and ask Robert to help fix one of them
+    - Roadblocks: I don't know why Khelil's test fails sometimes.
