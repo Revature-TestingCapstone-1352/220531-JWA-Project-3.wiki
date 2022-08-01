@@ -99,3 +99,8 @@
 * Katie: yesterday = studying + sprint meeting, today = more studying + working on TPD, no roadblocks
 * TC: worked w/Andy on ppt yesterday, today = working on ppt + studying, roadblocks: need some people from front end to communicate for presentation
 * Andy: worked w/TC on ppt yesterday, today is ppt + studying, roadblocks: need to communicate w/front end people
+
+## August 1st, 2022 (whole team)
+* Friday: Mostly presentation work, Katie in merge meeting and edited TPD, dispatch did 1 ticket. 
+* Today: Fill in wherever needed, study to prep for interview 
+* Roadblocks: none
