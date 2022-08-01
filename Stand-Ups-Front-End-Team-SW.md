@@ -374,7 +374,7 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 *Joshua*
 * Yesterday: studied for Hexaware assessment and interview
 * Roadblocks Experienced: N/A
-* Today: Take Hexaware assessment in the morning, possibly having the interview later today as well, help out where I can otherwise
+* Today: Take Hexaware assessment before 3PM EST, possibly having the interview later today as well
 * Roadblocks Expected: N/A
 
 *Stephen*
