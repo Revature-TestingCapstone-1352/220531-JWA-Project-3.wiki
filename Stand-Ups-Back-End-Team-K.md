@@ -100,7 +100,8 @@
 * TC: worked w/Andy on ppt yesterday, today = working on ppt + studying, roadblocks: need some people from front end to communicate for presentation
 * Andy: worked w/TC on ppt yesterday, today is ppt + studying, roadblocks: need to communicate w/front end people
 
-## August 1st, 2022 (whole team)
-* Friday: Mostly presentation work, Katie in merge meeting and edited TPD, dispatch did 1 ticket. 
-* Today: Fill in wherever needed, study to prep for interview 
-* Roadblocks: none
+## August 1st, 2022 
+* Kevin: Friday - looked at startup documentation and felt only README needs help, planning on working on README today, no roadblocks. 
+* TC: Friday - contacted front-end and got info needed for presentation, today: whatever is needed + finish presentation, roadblocks: front-end communication (didn't put what was needed, too busy/didn't hop in breakout room to talk things out together)
+* Andy: Friday - edited PPT slides + added in comments, today has test for interview (good luck!), no roadblocks.
+* Katie: Friday - edited TPD, studied, merge meeting. Today fill where needed and study. No roadblocks.
