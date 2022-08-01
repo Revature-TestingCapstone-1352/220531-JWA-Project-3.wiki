@@ -380,26 +380,26 @@ Welcome to the frontend_team_1 Daily Standups wiki!
 *Stephen*
 * Yesterday: 
 * Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Today: Finishing up the merge situation. Preparing for presentation. Preparing for interviews.
+* Roadblocks Expected:
 
 *William*
 * Yesterday: 
 * Roadblocks Experienced: 
-* Today: 
+* Today: Finishing up the merge situation. Cleaning repository. Preparing for presentation. Preparing for interviews.
 * Roadblocks Expected: 
 
 *Khellil*
-* Yesterday: 
+* Yesterday: Interview prep
 * Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Today: Keeping up with emails. Studying for interviews. Work on presentation/showcase.
+* Roadblocks Expected:
 
 *Theresa*
-* Yesterday: 
+* Yesterday: This past week worked with the presentation teams to prepare the presentation. Working on slides. Interview prep. 
 * Roadblocks Experienced: 
-* Today: 
-* Roadblocks Expected: 
+* Today: Keep preparing for interviews. Preparing presentations.
+* Roadblocks Expected:
 
 <u>**Tuesday 08/02/2022**</u>
 
